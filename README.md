@@ -1,6 +1,6 @@
 # mjh.im
 
-俊宏的个人主页：<https://mjh.im/>。原生 HTML、CSS 与 JavaScript，通过 GitHub Pages 发布。
+Junhong 的个人主页：<https://mjh.im/>。原生 HTML、CSS 与 JavaScript，通过 GitHub Pages 发布。
 
 页面是 iOS 26 式的液态玻璃风格。背后是一张「Go for it!」大字壁纸，导航、自我介绍、「现在在做」和作品入口都是浮在上面的玻璃；在 Chrome / Edge 里玻璃边缘会用 SVG 位移贴图真实折射背后的字，其他浏览器退回清透的毛玻璃。
 

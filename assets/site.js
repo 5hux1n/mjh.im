@@ -1,10 +1,10 @@
 // 个人资料。三个设计共用这一份文案，改这里即可。作品列表不在这里，统一由 PingMe 维护。
 export const SITE = {
   site: {
-    name: '俊宏',
+    name: 'Junhong',
     handle: '5hux1n',
     signature: 'junhong',
-    city: '山东滕州',
+    city: '山东',
     logo: 'touxiang.jpg',
     title: 'Go for it!',
     motto: 'Ideas used to be limited by skills. Not anymore.',
@@ -15,7 +15,7 @@ export const SITE = {
   },
   // 头像下面的几条基本信息：icon 可选 pin / age / male / work
   facts: [
-    { icon: 'pin', text: '山东滕州' },
+    { icon: 'pin', text: '山东' },
     { icon: 'age', text: '90后' },
     { icon: 'male', text: '男' },
     { icon: 'work', text: '自由职业' }

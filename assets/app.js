@@ -1,4 +1,4 @@
-import { SITE } from './site.js?v=20261025-glass';
+import { SITE } from './site.js?v=20261209';
 import { el, linkAttrs, themeToggle, worksCount, reducedMotion, boot } from './core.js?v=20261025-glass';
 import { SIGNATURE } from './signature.js?v=20261025-glass';
 
@@ -56,7 +56,7 @@ function hero() {
   return el('section', 'lg sheet hero', { 'aria-labelledby': 'heroTitle' }, [
     el('div', 'hero__id', null, [
       el('img', 'hero__avatar', { src: s.logo, alt: '', width: 76, height: 76 }),
-      signature(s.name + '（' + s.signature + '）')
+      signature(s.name)
     ]),
     facts,
     ...SITE.intro.map((t, i) => el('p', i === 0 ? 'hero__title' : 'hero__text', { text: t }))
